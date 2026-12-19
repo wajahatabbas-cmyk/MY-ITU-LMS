@@ -32,3 +32,16 @@ ITU LMS is a simple Learning Management System developed as a university lab pro
 
 ## Purpose
 The purpose of this project is to develop a basic LMS and practice web development, Firebase integration, database operations, and GitHub version control.
+
+
+## Testing
+The following features were tested:
+- Student registration and login.
+- Student logout.
+- Course creation and course listing.
+- Course details.
+- Assignment creation and viewing.
+- Assignment completion.
+- Data persistence after refreshing.
+- Access using a second student account.
+- Firestore security rules.
