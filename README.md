@@ -1,0 +1,34 @@
+# ITU LMS – Learning Management System
+
+## Project Description
+ITU LMS is a simple Learning Management System developed as a university lab project. It allows students to log in, view courses, and manage assignments.
+
+## Features
+- Student registration and login.
+- Student logout.
+- Dashboard.
+- Add and view courses.
+- View course details.
+- Create assignments.
+- View assignments.
+- Mark assignments as completed.
+- Firebase Authentication.
+- Cloud Firestore database.
+- Firestore security rules.
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Firebase Authentication
+- Cloud Firestore
+- Git and GitHub
+
+## Project Files
+- `index.html` – Website structure.
+- `style.css` – Website design and layout.
+- `script.js` – JavaScript functionality and Firebase connection.
+- `README.md` – Project documentation.
+
+## Purpose
+The purpose of this project is to develop a basic LMS and practice web development, Firebase integration, database operations, and GitHub version control.
