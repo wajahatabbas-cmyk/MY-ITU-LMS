@@ -45,3 +45,11 @@ The following features were tested:
 - Data persistence after refreshing.
 - Access using a second student account.
 - Firestore security rules.
+
+## Technologies Explanation
+- HTML is used to create the website structure.
+- CSS is used to design the website.
+- JavaScript handles user interactions and application logic.
+- Firebase Authentication manages student accounts.
+- Cloud Firestore stores courses, assignments, and completion records.
+- Git and GitHub are used for version control and project sharing.
